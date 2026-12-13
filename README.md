@@ -1,6 +1,6 @@
 # Chandu Esukula
 
-**AI Engineering · Software Engineering · Intelligent Systems**
+**AI & Software Engineering · Agentic AI · Physical AI · Cloud Infrastructure**
 
 M.S. Artificial Intelligence, University of St. Thomas | Expected December 2027  
 Nearly five years of enterprise technology experience at Dell Technologies
@@ -23,22 +23,23 @@ Project results are historical repository-reported measurements, not independent
 
 ## Technical competencies
 
-**Applied** = project or professional experience; **Academic** = coursework and conceptual study; **Developing** = current learning, not a proficiency claim.
+The applied column reflects project and professional experience. The study and research column describes broader technical interests and curriculum, rather than claims of implemented systems or professional proficiency.
 
-| Domain | Applied | Academic / developing |
+| Domain | Applied engineering | Study & research interests |
 | --- | --- | --- |
-| Programming | Python, C#, SQL, JavaScript, TypeScript | C++, Java (developing) |
-| Computer science | OOP, software architecture, system design, concurrency | Data structures, algorithms, computational complexity (academic practice) |
+| Programming | Python, C#, SQL, JavaScript, TypeScript | C++, Java |
+| Computer science | OOP, software architecture, system design, concurrency | Data structures, algorithms, computational complexity, operating systems, networking, memory management |
 | Machine learning | NumPy, Pandas, scikit-learn, regression, classification, statistical modeling, feature engineering | Advanced statistical learning |
-| Deep learning | PyTorch, CNNs, GRUs, YOLO | TensorFlow, Keras, RNNs, U-Net, Transformers (academic/research study) |
-| Generative AI | LLM evaluation, RAG, embeddings, FAISS, rank fusion | Multimodal AI, fine-tuning, neural reranking (developing) |
-| Agentic AI | Bounded model selection, typed evidence contracts, validation | ReAct, Reflection, Reflexion, tool calling, structured outputs, state management (academic); LangChain and LangGraph (completed coursework); MCP and multi-agent systems (developing) |
-| AI ethics & governance | Guardrails, evidence provenance, auditability, authentication, authorization, chatbot evaluation | Responsible AI, evaluation harness engineering, risk classification, prompt injection, human-in-the-loop (academic and professional exposure) |
-| Software engineering | HLD, REST APIs, FastAPI, ASP.NET Core, React, distributed systems, event-driven architecture, idempotency, transactional outbox, fault tolerance, automated testing | Advanced architecture and performance engineering |
-| MLOps / LLMOps / AgentOps | Frozen model artifacts, reproducible evaluations, automated validation | MLflow, OpenTelemetry, Apache Airflow, Databricks, experiment tracking, observability, model lifecycle management (developing) |
-| Cloud & DevOps | Azure, Docker, GitHub Actions, CI/CD, Bicep/IaC | AWS, Kubernetes (developing) |
-| Data engineering | PostgreSQL, SQLite, Supabase (prior project work), RabbitMQ, ingestion, preprocessing, analytical pipelines | Scalable data platforms |
-| Cybersecurity | Enterprise infrastructure security, access boundaries, signed artifact verification | Network security, encryption, cryptography, threat modeling (academic/enterprise exposure) |
+| Deep learning | PyTorch, CNNs, GRUs, YOLO | TensorFlow, Keras, RNNs, U-Net, Transformers |
+| Physical AI & computer vision | Multi-view perception, YOLO-World, ByteTrack, camera calibration, ground-plane projection, temporal forecasting, residual GRU models | Robotics, embodied AI, sensor fusion, world models, simulation, edge inference, uncertainty quantification |
+| Generative AI | LLM evaluation, RAG, embeddings, FAISS, rank fusion | Multimodal AI, fine-tuning, neural reranking |
+| Agentic AI | Bounded model selection, typed evidence contracts, validation | ReAct, Reflection, Reflexion, tool calling, structured outputs, state management; LangChain and LangGraph; MCP and multi-agent systems |
+| AI ethics & governance | Guardrails, evidence provenance, auditability, authentication, authorization, chatbot evaluation | Responsible AI, evaluation harness engineering, risk classification, prompt injection, human-in-the-loop |
+| Software engineering | HLD, REST APIs, FastAPI, ASP.NET Core, React, distributed systems, event-driven architecture, idempotency, transactional outbox, fault tolerance, automated testing | Advanced architecture, low-latency computing, profiling, C++ performance engineering |
+| MLOps / LLMOps / AgentOps | Frozen model artifacts, reproducible evaluations, automated validation | MLflow, OpenTelemetry, Apache Airflow, Databricks, experiment tracking, observability, model registry, drift monitoring, distributed inference |
+| Cloud & DevOps | Azure, Docker, GitHub Actions, CI/CD, Bicep/IaC | AWS, SageMaker AI, Bedrock, Kubernetes, Terraform |
+| Data engineering | PostgreSQL, SQLite, Supabase (prior project work), RabbitMQ, ingestion, preprocessing, analytical pipelines | Apache Spark, Arrow, Parquet, DuckDB, scalable data platforms |
+| Cybersecurity | Enterprise infrastructure security, access boundaries, signed artifact verification | Network security, encryption, cryptography, threat modeling |
 | Business intelligence | Power BI, Excel, visualization, enterprise analytics | Advanced analytics engineering |
 
 ## Professional experience
@@ -80,25 +81,22 @@ Graduate focus: machine learning, deep learning, agentic AI, intelligent systems
 - Introduction to HTML, CSS, and JavaScript
 - Getting Started with Git and GitHub
 
-### Continuing education (December 2026)
+### Professional development curriculum
 
-| Program | Status |
+| Provider | Programs and training |
 | --- | --- |
-| IBM RAG and Agentic AI | 7 of 10 courses completed |
-| IBM Full Stack Software Developer | 4 of 15 courses completed |
-| IBM Generative AI Engineering | In progress |
-| IBM Cybersecurity Fundamentals | Planned |
-| AWS ML Engineer Associate | Planned training |
-| AWS Cloud Solutions Architect | Planned training |
-| AWS Cloud Practitioner Essentials | Planned training |
-| Google Cybersecurity | Planned |
+| IBM | RAG and Agentic AI; Generative AI Engineering; Full Stack Software Developer; Cybersecurity Fundamentals |
+| AWS | ML Engineer Associate training; Cloud Solutions Architect training; Cloud Practitioner Essentials |
+| Google | Cybersecurity |
 
-AWS training is not an AWS certification exam credential.
+This curriculum includes planned study as well as completed coursework. AWS training is distinct from official exam-based certification.
 
-## Current research and learning
+## Research & engineering interests
 
 - Governed agents, reliable tool interfaces, evaluation harnesses and evidence-grounded generation.
-- Physical AI, spatiotemporal forecasting, satellite imagery and dataset leakage auditing.
+- Physical AI, embodied intelligence, visual world models, robotics simulation, spatiotemporal forecasting, satellite imagery and dataset leakage auditing.
+- Efficient AI inference, quantization, GPU acceleration, edge deployment and performance benchmarking.
+- Agent interoperability, MCP, agent security, reliable tool execution, evaluation-driven development and human oversight.
 - Distributed transaction correctness, cloud-native ML systems and model observability.
 - C++, Java, algorithms, performance engineering and reproducible experimentation.
 
