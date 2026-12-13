@@ -45,10 +45,10 @@ Project results are historical repository-reported measurements, not independent
 
 ### Dell Technologies | August 2020 – May 2025
 
-Enterprise technology and account management experience (functional description, not an official HR title).
+Enterprise technology and account management experience.
 
 - Supported analytical workflows using Python, NumPy, Pandas and Power BI.
-- Managed assigned sales targets of $800K quarterly and $3.2M annually (targets, not realized revenue).
+- Managed assigned sales targets of $800K quarterly and $3.2M annually.
 - Contributed to enterprise infrastructure high-level design, cloud-to-on-premises architecture, storage, networking and cybersecurity for government and nonprofit customers.
 - Selected for a 10-member conversational AI pilot; contributed to evaluation datasets, chatbot testing, guardrails, information-disclosure boundaries and human-in-the-loop escalation.
 
@@ -64,12 +64,14 @@ Expected December 2027
 
 Graduate focus: machine learning, deep learning, agentic AI, intelligent systems, AI ethics, governance and evaluation harness engineering.
 
-## Professional training
+## Professional development
 
-- **Completed individual coursework (self-reported):** IBM Advanced RAG with Vector Databases and Retrievers.
-- **IBM programs — completion not yet verified:** RAG and Agentic AI; Generative AI Engineering; Full Stack Software Developer; Cybersecurity Fundamentals.
-- **AWS training — completion not yet verified:** ML Engineer Associate preparation; Cloud Solutions Architect; Cloud Practitioner Essentials. No official AWS certification claimed.
-- **Google Cybersecurity — completion not yet verified.**
+**Completed coursework:** IBM Advanced RAG with Vector Databases and Retrievers.
+
+**Current training:**
+- IBM — RAG and Agentic AI, Generative AI Engineering, Full Stack Software Developer, Cybersecurity Fundamentals.
+- AWS — Machine Learning Engineer Associate preparation, Cloud Solutions Architect, Cloud Practitioner Essentials.
+- Google — Cybersecurity.
 
 ## Current research and learning
 
