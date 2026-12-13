@@ -7,7 +7,7 @@ Nearly five years of enterprise technology experience at Dell Technologies
 
 I build intelligent software with an emphasis on correctness, reproducibility, security and measurable outcomes. My graduate work and engineering portfolio connect applied machine learning with distributed systems, evidence-grounded AI, computer vision and cloud-native delivery.
 
-[GitHub](https://github.com/ChanduEsukula) · [LedgerForge demo](https://ledgerforge-api.blackpond-2a103e3f.northcentralus.azurecontainerapps.io) · [Dav AI demo](https://dav-ai.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/chandu-esukula-a15454266/) · [LedgerForge demo](https://ledgerforge-api.blackpond-2a103e3f.northcentralus.azurecontainerapps.io) · [Dav AI demo](https://dav-ai.vercel.app)
 
 ## Selected engineering projects
 
@@ -32,7 +32,7 @@ Project results are historical repository-reported measurements, not independent
 | Machine learning | NumPy, Pandas, scikit-learn, regression, classification, statistical modeling, feature engineering | Advanced statistical learning |
 | Deep learning | PyTorch, CNNs, GRUs, YOLO | TensorFlow, Keras, RNNs, U-Net, Transformers (academic/research study) |
 | Generative AI | LLM evaluation, RAG, embeddings, FAISS, rank fusion | Multimodal AI, fine-tuning, neural reranking (developing) |
-| Agentic AI | Bounded model selection, typed evidence contracts, validation | ReAct, Reflection, Reflexion, tool calling, structured outputs, state management (academic); LangChain, LangGraph, MCP, multi-agent systems (developing) |
+| Agentic AI | Bounded model selection, typed evidence contracts, validation | ReAct, Reflection, Reflexion, tool calling, structured outputs, state management (academic); LangChain and LangGraph (completed coursework); MCP and multi-agent systems (developing) |
 | AI ethics & governance | Guardrails, evidence provenance, auditability, authentication, authorization, chatbot evaluation | Responsible AI, evaluation harness engineering, risk classification, prompt injection, human-in-the-loop (academic and professional exposure) |
 | Software engineering | HLD, REST APIs, FastAPI, ASP.NET Core, React, distributed systems, event-driven architecture, idempotency, transactional outbox, fault tolerance, automated testing | Advanced architecture and performance engineering |
 | MLOps / LLMOps / AgentOps | Frozen model artifacts, reproducible evaluations, automated validation | MLflow, OpenTelemetry, Apache Airflow, Databricks, experiment tracking, observability, model lifecycle management (developing) |
@@ -43,7 +43,7 @@ Project results are historical repository-reported measurements, not independent
 
 ## Professional experience
 
-### Dell Technologies | August 2020 – May 2025
+### Dell Technologies | Senior Account Manager (progressive roles) | August 2020 – May 2025
 
 Enterprise technology and account management experience.
 
@@ -66,12 +66,34 @@ Graduate focus: machine learning, deep learning, agentic AI, intelligent systems
 
 ## Professional development
 
-**Completed coursework:** IBM Advanced RAG with Vector Databases and Retrievers.
+### Completed IBM coursework (Coursera)
 
-**Current training:**
-- IBM — RAG and Agentic AI, Generative AI Engineering, Full Stack Software Developer, Cybersecurity Fundamentals.
-- AWS — Machine Learning Engineer Associate preparation, Cloud Solutions Architect, Cloud Practitioner Essentials.
-- Google — Cybersecurity.
+- Develop Generative AI Applications: Get Started
+- Build RAG Applications: Get Started
+- Vector Databases for RAG: An Introduction
+- Advanced RAG with Vector Databases and Retrievers
+- Build Multimodal Generative AI Applications
+- Fundamentals of Building AI Agents
+- Agentic AI with LangChain and LangGraph
+- Introduction to Software Engineering
+- Introduction to Cloud Computing
+- Introduction to HTML, CSS, and JavaScript
+- Getting Started with Git and GitHub
+
+### Continuing education (December 2026)
+
+| Program | Status |
+| --- | --- |
+| IBM RAG and Agentic AI | 7 of 10 courses completed |
+| IBM Full Stack Software Developer | 4 of 15 courses completed |
+| IBM Generative AI Engineering | In progress |
+| IBM Cybersecurity Fundamentals | Planned |
+| AWS ML Engineer Associate | Planned training |
+| AWS Cloud Solutions Architect | Planned training |
+| AWS Cloud Practitioner Essentials | Planned training |
+| Google Cybersecurity | Planned |
+
+AWS training is not an AWS certification exam credential.
 
 ## Current research and learning
 
